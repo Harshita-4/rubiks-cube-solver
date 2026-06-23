@@ -1,0 +1,5 @@
+*.o
+*.out
+solver
+.vscode/
+.DS_Store
